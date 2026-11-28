@@ -1,0 +1,6 @@
+# DeepSeek Harness 插件入口：只挂一个 Loader 行，配置里给出本机知识库目录。
+- insert:
+    - id: zhiliu-folio
+      name: dsh-zhiliu-folio
+      config:
+        directory: !!js dshHomePath('zhiliu-folio')
